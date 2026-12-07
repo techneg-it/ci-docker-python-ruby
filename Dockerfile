@@ -21,7 +21,7 @@
 # OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 # SOFTWARE.
 
-FROM techneg/ci-pre-commit:v2.5.71@sha256:27359a89242ff578c9f7a5024133ac148a194b9f38d15d6441ea6bcd9896ad00
+FROM techneg/ci-pre-commit:v2.5.72@sha256:cd492d87d4fa57b5166de034fb0380fb60a29b36a44a924843f7242caf469d8c
 
 # add more arguments from CI to the image so that `$ env` should reveal more info
 ARG CI_BUILD_ID
